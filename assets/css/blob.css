@@ -1,0 +1,93 @@
+#up1,
+#up2,
+#up3,
+#up4,
+#up5,
+#up6,
+#down {
+  position: fixed;
+  pointer-events: none;
+  border-radius: 42% 58% 63% 37% / 41% 44% 56% 59%;
+  background: radial-gradient(
+    circle at 35% 35%,
+    rgba(255, 79, 139, 0.42) 0%,
+    rgba(181, 23, 158, 0.24) 55%,
+    transparent 78%
+  );
+  will-change: transform;
+  z-index: 0;
+}
+
+#up1 {
+  width: 280px;
+  height: 280px;
+  top: 5%;
+  left: -40px;
+  animation: blob-drift-a 9s ease-in-out infinite alternate;
+}
+
+#up2 {
+  width: 150px;
+  height: 150px;
+  top: 12%;
+  right: 8%;
+  animation: blob-drift-b 11s ease-in-out infinite alternate;
+}
+
+#up3 {
+  width: 220px;
+  height: 180px;
+  bottom: 15%;
+  left: 12%;
+  animation: blob-drift-b 10s ease-in-out infinite alternate;
+}
+
+#up4 {
+  width: 340px;
+  height: 310px;
+  bottom: -60px;
+  left: 35%;
+  animation: blob-drift-a 12s ease-in-out infinite alternate;
+}
+
+#up5 {
+  width: 310px;
+  height: 310px;
+  bottom: 4%;
+  right: -50px;
+  animation: blob-drift-a 11s ease-in-out infinite alternate;
+}
+
+#up6 {
+  width: 230px;
+  height: 240px;
+  top: 32%;
+  right: 12%;
+  animation: blob-drift-b 10s ease-in-out infinite alternate;
+}
+
+#down {
+  width: 380px;
+  height: 380px;
+  top: 25%;
+  left: 32%;
+  animation: blob-drift-a 13s ease-in-out infinite alternate;
+}
+
+@keyframes blob-drift-a {
+  from {
+    transform: translate3d(-20px, -15px, 0) rotate(-18deg) scale(0.95);
+  }
+  to {
+    transform: translate3d(28px, 22px, 0) rotate(18deg) scale(1.06);
+  }
+}
+
+@keyframes blob-drift-b {
+  from {
+    transform: translate3d(22px, -18px, 0) rotate(14deg) scale(1.05);
+  }
+  to {
+    transform: translate3d(-24px, 20px, 0) rotate(-14deg) scale(0.94);
+  }
+}

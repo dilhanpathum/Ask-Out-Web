@@ -1,0 +1,303 @@
+@font-face {
+  font-family: 'Quicksand';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url('../fonts/quicksand-latin.woff2') format('woff2');
+}
+
+:root {
+  --font-main: 'Quicksand', 'Trebuchet MS', system-ui, -apple-system, sans-serif;
+
+  /* Cohesive romantic palette */
+  --rose-500: #ff4f8b;
+  --rose-400: #ff758c;
+  --coral-400: #ff9a6c;
+  --berry-700: #6b133d;
+  --plum-950: #0d0919;
+  --plum-900: #161029;
+  --orchid-400: #c77dff;
+  --gold-300: #ffd180;
+  --gold-200: #ffe8ba;
+  --blush-100: #fff0f5;
+  --blush-200: #ffd6e5;
+  --ink-dark: #2a1829;
+
+  /* Gradients */
+  --grad-primary: linear-gradient(135deg, #ff4f8b 0%, #ff758c 52%, #ff9a6c 100%);
+  --grad-primary-hover: linear-gradient(135deg, #ff3377 0%, #ff6380 52%, #ff8a56 100%);
+  --grad-orchid: linear-gradient(135deg, #b5179e 0%, #ff4f8b 55%, #ff9a6c 100%);
+  --grad-dark-glass: linear-gradient(135deg, rgba(35, 25, 52, 0.82), rgba(20, 14, 34, 0.9));
+
+  /* Shadows & glows */
+  --shadow-btn-primary: 0 10px 28px rgba(255, 79, 139, 0.38), 0 2px 8px rgba(0, 0, 0, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  --shadow-btn-primary-hover: 0 14px 34px rgba(255, 79, 139, 0.52), 0 0 24px rgba(255, 117, 140, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  --shadow-btn-glass: 0 8px 24px rgba(0, 0, 0, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+  --shadow-card-dark: 0 20px 50px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+
+  /* Motion */
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  height: 100%;
+}
+
+body {
+  font-family: var(--font-main);
+  font-weight: 500;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-main);
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  text-decoration: none;
+}
+
+button {
+  font-family: var(--font-main);
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2.5px solid var(--gold-300);
+  outline-offset: 3px;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Subtle shared pill style for romantic name clues */
+.secret-clue {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  max-width: min(92vw, 520px);
+  padding: 0.42rem 0.95rem;
+  border-radius: 999px;
+  font-size: clamp(0.75rem, 2.4vw, 0.88rem);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--gold-200);
+  background: rgba(20, 12, 34, 0.58);
+  border: 1px solid rgba(255, 209, 128, 0.38);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  line-height: 1.35;
+}
+
+.secret-clue strong,
+.clue-letter {
+  color: var(--gold-300);
+  font-weight: 700;
+  text-shadow: 0 0 12px rgba(255, 209, 128, 0.65);
+}
+
+.secret-clue--light {
+  color: #6f2d53;
+  background: rgba(255, 255, 255, 0.72);
+  border-color: rgba(255, 79, 139, 0.28);
+  box-shadow: 0 6px 20px rgba(107, 19, 61, 0.1);
+}
+
+.secret-clue--light strong,
+.secret-clue--light .clue-letter {
+  color: #c81d66;
+  text-shadow: 0 0 10px rgba(255, 79, 139, 0.28);
+}
+
+/* Watermark + compact home button cleanly positioned above safe area */
+.watermark {
+  opacity: 0.88;
+  position: fixed;
+  bottom: max(0.7rem, env(safe-area-inset-bottom));
+  left: 50%;
+  transform: translateX(-50%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  font-size: 0.84rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  z-index: 1200;
+  white-space: nowrap;
+  text-align: center;
+  pointer-events: auto;
+  transition: opacity 0.2s ease;
+}
+
+.watermark:hover {
+  opacity: 1;
+}
+
+.watermark a {
+  color: inherit;
+}
+
+.home-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28rem;
+  padding: 0.24rem 0.62rem;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: inherit;
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid currentColor;
+  text-decoration: none;
+  opacity: 0.92;
+  transition: transform 0.2s var(--ease-spring), opacity 0.2s ease, background 0.2s ease;
+}
+
+.home-btn:hover {
+  opacity: 1;
+  transform: translateY(-1px) scale(1.05);
+  background: rgba(255, 79, 139, 0.28);
+}
+
+.home-btn:active {
+  transform: scale(0.95);
+}
+
+@media (max-width: 480px) {
+  .watermark {
+    font-size: 0.74rem;
+    gap: 0.4rem;
+    bottom: max(0.65rem, env(safe-area-inset-bottom));
+    max-width: calc(100vw - 6.8rem);
+  }
+
+  .home-btn {
+    padding: 0.22rem 0.52rem;
+    font-size: 0.68rem;
+  }
+}
+
+/* Lightweight floating music button (no GPU backdrop blur lag) */
+.music-toggle {
+  position: fixed;
+  right: max(0.85rem, env(safe-area-inset-right));
+  bottom: max(0.85rem, env(safe-area-inset-bottom));
+  z-index: 2000;
+  width: 2.75rem;
+  height: 2.75rem;
+  display: grid;
+  place-items: center;
+  font-size: 1.15rem;
+  line-height: 1;
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  border-radius: 50%;
+  background: rgba(18, 12, 32, 0.78);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
+  color: #fff;
+  cursor: pointer;
+  opacity: 0.9;
+  transition: opacity 0.2s ease, transform 0.2s var(--ease-spring), border-color 0.2s ease;
+}
+
+.music-toggle:hover {
+  opacity: 1;
+  transform: scale(1.1);
+  border-color: rgba(255, 117, 140, 0.7);
+  box-shadow: 0 10px 26px rgba(255, 79, 139, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+.music-toggle:active {
+  transform: scale(0.95);
+}
+
+.music-toggle.is-muted {
+  opacity: 0.58;
+}
+
+.music-toggle.is-loading {
+  font-size: 0;
+  opacity: 0.9;
+  cursor: progress;
+}
+
+.music-toggle.is-loading::after {
+  content: '';
+  width: 1.15rem;
+  height: 1.15rem;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top-color: var(--rose-400);
+  border-radius: 50%;
+  animation: music-spin 0.8s linear infinite;
+}
+
+@keyframes music-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes soft-float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes gentle-pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.03);
+  }
+}
+
+@keyframes sparkle-glow {
+  0%, 100% {
+    opacity: 0.86;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.02);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

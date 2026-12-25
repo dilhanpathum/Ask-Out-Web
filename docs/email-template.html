@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>She Said YES! - Notification</title>
+</head>
+<body style="margin:0; padding:0; background-color:#120a1f; font-family:'Segoe UI', Trebuchet MS, Arial, sans-serif; color:#2a1829;">
+  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="background-color:#120a1f; padding:32px 14px;">
+    <tr>
+      <td align="center">
+        <!-- Main Card -->
+        <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="max-width:560px; background-color:#ffffff; border-radius:24px; overflow:hidden; box-shadow:0 20px 50px rgba(0,0,0,0.45);">
+
+          <!-- Gradient Header -->
+          <tr>
+            <td align="center" style="background:linear-gradient(135deg,#ff4f8b 0%,#c81d66 55%,#5a1242 100%); background-color:#c81d66; padding:42px 28px 34px 28px;">
+              <div style="display:inline-block; width:68px; height:68px; line-height:68px; border-radius:50%; background:rgba(255,255,255,0.2); border:2px solid rgba(255,255,255,0.45); font-size:32px; margin-bottom:14px;">
+                &#128150;
+              </div>
+              <p style="margin:0 0 8px 0; font-size:12px; font-weight:700; letter-spacing:2.5px; text-transform:uppercase; color:#ffe8ba;">
+                &#10024; Moment You Were Waiting For &#10024;
+              </p>
+              <h1 style="margin:0; font-size:30px; line-height:1.2; font-weight:800; color:#ffffff;">
+                She Reached the Last Page!
+              </h1>
+              <p style="margin:10px 0 0 0; font-size:16px; line-height:1.5; color:#ffe6f0;">
+                Someone special (<strong style="color:#ffd180;">{{crush_name}}</strong>) just landed on <em>&ldquo;I Love You Too!&rdquo;</em>
+              </p>
+            </td>
+          </tr>
+
+          <!-- Highlight Banner -->
+          <tr>
+            <td style="padding:26px 28px 8px 28px;">
+              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="background:linear-gradient(135deg,#fff3f8 0%,#fdf4ff 100%); background-color:#fff3f8; border:1px solid #ffd1e2; border-radius:16px;">
+                <tr>
+                  <td align="center" style="padding:18px 20px;">
+                    <p style="margin:0; font-size:12px; font-weight:700; letter-spacing:1.4px; text-transform:uppercase; color:#b82563;">
+                      How She Got There
+                    </p>
+                    <p style="margin:8px 0 0 0; font-size:17px; font-weight:700; color:#2a1829; line-height:1.4;">
+                      {{reached_from}}
+                    </p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Details Table -->
+          <tr>
+            <td style="padding:18px 28px 26px 28px;">
+              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="border-collapse:collapse;">
+                <tr>
+                  <td style="padding:13px 0; border-bottom:1px solid #f2e6ee; font-size:13px; font-weight:700; color:#8a5d76; width:34%; vertical-align:top;">
+                    &#128197; Time
+                  </td>
+                  <td style="padding:13px 0; border-bottom:1px solid #f2e6ee; font-size:14px; font-weight:600; color:#2a1829; vertical-align:top;">
+                    {{visit_time}}
+                  </td>
+                </tr>
+                <tr>
+                  <td style="padding:13px 0; border-bottom:1px solid #f2e6ee; font-size:13px; font-weight:700; color:#8a5d76; vertical-align:top;">
+                    &#128241; Device
+                  </td>
+                  <td style="padding:13px 0; border-bottom:1px solid #f2e6ee; font-size:14px; font-weight:600; color:#2a1829; vertical-align:top;">
+                    {{device}}
+                  </td>
+                </tr>
+                <tr>
+                  <td style="padding:13px 0; border-bottom:1px solid #f2e6ee; font-size:13px; font-weight:700; color:#8a5d76; vertical-align:top;">
+                    &#127760; Browser
+                  </td>
+                  <td style="padding:13px 0; border-bottom:1px solid #f2e6ee; font-size:14px; font-weight:600; color:#2a1829; vertical-align:top;">
+                    {{browser}}
+                  </td>
+                </tr>
+                <tr>
+                  <td style="padding:13px 0; font-size:13px; font-weight:700; color:#8a5d76; vertical-align:top;">
+                    &#128279; Page URL
+                  </td>
+                  <td style="padding:13px 0; font-size:13px; color:#c81d66; word-break:break-all; vertical-align:top;">
+                    <a href="{{page_url}}" style="color:#c81d66; text-decoration:underline;">{{page_url}}</a>
+                  </td>
+                </tr>
+              </table>
+
+              <!-- CTA Button -->
+              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="margin-top:26px;">
+                <tr>
+                  <td align="center">
+                    <a href="{{page_url}}" style="display:inline-block; padding:14px 30px; border-radius:999px; background:linear-gradient(135deg,#ff4f8b 0%,#ff8566 100%); background-color:#ff4f8b; color:#ffffff; font-size:15px; font-weight:700; text-decoration:none; letter-spacing:0.3px;">
+                      Open the Happy Ending &#10084;&#65039;
+                    </a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td align="center" style="background-color:#fbf5f9; border-top:1px solid #f2e4ee; padding:18px 24px;">
+              <p style="margin:0; font-size:12px; color:#8a6279; line-height:1.5;">
+                Sent automatically from your <strong>But... I Love You</strong> page<br />
+                Made by <strong>DP</strong> &#10084;&#65039;
+              </p>
+            </td>
+          </tr>
+
+        </table>
+        <!-- /Main Card -->
+
+        <p style="margin:18px 0 0 0; font-size:11px; color:#a992b8; text-align:center;">
+          You receive this only once per session when someone lands on the final page.
+        </p>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
