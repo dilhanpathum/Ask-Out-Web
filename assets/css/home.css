@@ -142,6 +142,24 @@ body.hovered .container img {
     content: "Hiiiii Cutieee \1F49E";
 }
 
+@media (hover: none), (pointer: coarse) {
+    .container .btn#hover.is-peeking {
+        flex-direction: column;
+        gap: 0.12rem;
+        line-height: 1.15;
+        padding-top: 0.55rem;
+        padding-bottom: 0.55rem;
+    }
+
+    .container .btn#hover.is-peeking::after {
+        content: "(press again)";
+        font-size: 0.72rem;
+        font-weight: 500;
+        letter-spacing: 0.03em;
+        opacity: 0.92;
+    }
+}
+
 .secret-clue {
     animation: sparkle-glow 3.4s ease-in-out infinite;
 }
